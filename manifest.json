@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Popup Guard",
+  "version": "1.0",
+  "description": "Chặn tab mới và hỏi trước khi mở.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "manage.html"
+  }
+}
