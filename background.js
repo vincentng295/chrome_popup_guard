@@ -31,7 +31,7 @@ chrome.webNavigation.onCreatedNavigationTarget.addListener(function(details) {
         chrome.tabs.remove(details.tabId);
 
         chrome.windows.create({
-            url: chrome.runtime.getURL("popup.html"),
+            url: chrome.runtime.getURL("popup.html") + "?url=" + encodeURIComponent(pendingUrl),
             type: "normal",
             width: 400,
             height: 280

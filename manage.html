@@ -2,16 +2,50 @@
 <html>
 <head>
   <meta charset="UTF-8">
+    <style>
+      body {
+        width: 420px;   /* chỉnh số này để rộng hơn */
+        min-height: 400px;
+        font-family: Arial, sans-serif;
+        padding: 10px;
+      }
+
+      ul {
+        max-height: 150px;
+        overflow-y: auto;
+      }
+
+      button {
+        margin-left: 8px;
+      }
+
+      span.remove-btn {
+        color: red;
+        cursor: pointer;
+        margin-left: 8px;
+      }
+    </style>
 </head>
 <body>
-  <h3>Quản lý quyền</h3>
+  <h3 id="lang_label"></h3>
 
-  <h4>Luôn cho phép</h4>
-  <ul id="whitelist"></ul>
+  <select id="language_select">
+    <option value="en">English</option>
+    <option value="vi">Tiếng Việt</option>
+  </select>
 
-  <h4>Luôn từ chối</h4>
-  <ul id="blacklist"></ul>
+  <hr>
+  <div>
+    <h4 id="whitelist_title"></h4>
+    <ul id="whitelist"></ul>
+  </div>
 
+  <div>
+    <h4 id="blacklist_title"></h4>
+    <ul id="blacklist"></ul>
+  </div>
+
+  <script src="i18n.js"></script>
   <script src="manage.js"></script>
 </body>
 </html>
